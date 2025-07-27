@@ -12,6 +12,8 @@ import logging
 import os
 
 
+import utils.transport
+import utils.session
 def get_args():
     parser = argparse.ArgumentParser()
     parser.add_argument('image_path', type=str, help='Path to image') #dest='image filepath', default='./test_images/wild_pansy.jpg')
